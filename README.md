@@ -58,9 +58,11 @@ The application will open in your web browser.
 
 The Jupyter Notebook can also be viewed directly on GitHub, including its saved experimental results and visualisations.
 
-## Development Note
+## Live Demo
 
-This project was developed as a learning exercise with AI-assisted implementation and documentation to explore graph search, computational performance and route optimisation.
+[Launch the Interactive Route Planning Simulator](https://intelligent-route-planning.streamlit.app)
+
+Explore different search algorithms, customise navigation environments and compare their performance directly in your browser. No installation is required.
 
 ## Author
 
